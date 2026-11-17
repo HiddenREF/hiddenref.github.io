@@ -1,0 +1,731 @@
+[
+  {
+    "Main Panel":"C",
+    "UoA number":14,
+    "Unit of Assessment":"Geography and Environmental Studies",
+    "Institution":"Bath Spa University",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":1
+  },
+  {
+    "Main Panel":"C",
+    "UoA number":22,
+    "Unit of Assessment":"Anthropology and Development Studies",
+    "Institution":"School of Oriental and African Studies",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":2
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":26,
+    "Unit of Assessment":"Modern Languages and Linguistics",
+    "Institution":"University of Cambridge",
+    "Output type code":"S",
+    "Output type":"Research data sets and databases",
+    "Number of outputs":1
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":27,
+    "Unit of Assessment":"English Language and Literature",
+    "Institution":"Bath Spa University",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":4
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":27,
+    "Unit of Assessment":"English Language and Literature",
+    "Institution":"Birkbeck College",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":1
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":27,
+    "Unit of Assessment":"English Language and Literature",
+    "Institution":"The University of Leeds",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":1
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":27,
+    "Unit of Assessment":"English Language and Literature",
+    "Institution":"University of Cambridge",
+    "Output type code":"Q",
+    "Output type":"Digital or visual media",
+    "Number of outputs":1
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":27,
+    "Unit of Assessment":"English Language and Literature",
+    "Institution":"University of Cambridge",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":1
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":27,
+    "Unit of Assessment":"English Language and Literature",
+    "Institution":"University of Cambridge",
+    "Output type code":"I",
+    "Output type":"Performance",
+    "Number of outputs":1
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":27,
+    "Unit of Assessment":"English Language and Literature",
+    "Institution":"University of Gloucestershire",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":2
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":28,
+    "Unit of Assessment":"History",
+    "Institution":"Bath Spa University",
+    "Output type code":"M",
+    "Output type":"Exhibition",
+    "Number of outputs":1
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":32,
+    "Unit of Assessment":"Art and Design: History, Practice and Theory",
+    "Institution":"Abertay University",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":9
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":32,
+    "Unit of Assessment":"Art and Design: History, Practice and Theory",
+    "Institution":"Anglia Ruskin University Higher Education Corporation",
+    "Output type code":"K",
+    "Output type":"Design",
+    "Number of outputs":1
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":32,
+    "Unit of Assessment":"Art and Design: History, Practice and Theory",
+    "Institution":"Bath Spa University",
+    "Output type code":"L",
+    "Output type":"Artefact",
+    "Number of outputs":5
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":32,
+    "Unit of Assessment":"Art and Design: History, Practice and Theory",
+    "Institution":"Bath Spa University",
+    "Output type code":"K",
+    "Output type":"Design",
+    "Number of outputs":2
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":32,
+    "Unit of Assessment":"Art and Design: History, Practice and Theory",
+    "Institution":"Bath Spa University",
+    "Output type code":"M",
+    "Output type":"Exhibition",
+    "Number of outputs":29
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":32,
+    "Unit of Assessment":"Art and Design: History, Practice and Theory",
+    "Institution":"Bath Spa University",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":8
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":32,
+    "Unit of Assessment":"Art and Design: History, Practice and Theory",
+    "Institution":"Bath Spa University",
+    "Output type code":"I",
+    "Output type":"Performance",
+    "Number of outputs":9
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":32,
+    "Unit of Assessment":"Art and Design: History, Practice and Theory",
+    "Institution":"Birkbeck College",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":7
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":32,
+    "Unit of Assessment":"Art and Design: History, Practice and Theory",
+    "Institution":"Bournemouth University",
+    "Output type code":"L",
+    "Output type":"Artefact",
+    "Number of outputs":1
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":32,
+    "Unit of Assessment":"Art and Design: History, Practice and Theory",
+    "Institution":"Bournemouth University",
+    "Output type code":"H",
+    "Output type":"Website content",
+    "Number of outputs":1
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":32,
+    "Unit of Assessment":"Art and Design: History, Practice and Theory",
+    "Institution":"De Montfort University",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":6
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":32,
+    "Unit of Assessment":"Art and Design: History, Practice and Theory",
+    "Institution":"Edinburgh Napier University",
+    "Output type code":"Q",
+    "Output type":"Digital or visual media",
+    "Number of outputs":7
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":32,
+    "Unit of Assessment":"Art and Design: History, Practice and Theory",
+    "Institution":"Edinburgh Napier University",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":3
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":32,
+    "Unit of Assessment":"Art and Design: History, Practice and Theory",
+    "Institution":"Glasgow School of Art",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":17
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":32,
+    "Unit of Assessment":"Art and Design: History, Practice and Theory",
+    "Institution":"Liverpool John Moores University",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":15
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":32,
+    "Unit of Assessment":"Art and Design: History, Practice and Theory",
+    "Institution":"Ravensbourne University London",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":2
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":32,
+    "Unit of Assessment":"Art and Design: History, Practice and Theory",
+    "Institution":"Royal College of Art(The)",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":68
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":32,
+    "Unit of Assessment":"Art and Design: History, Practice and Theory",
+    "Institution":"Staffordshire University",
+    "Output type code":"L",
+    "Output type":"Artefact",
+    "Number of outputs":1
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":32,
+    "Unit of Assessment":"Art and Design: History, Practice and Theory",
+    "Institution":"Staffordshire University",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":1
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":32,
+    "Unit of Assessment":"Art and Design: History, Practice and Theory",
+    "Institution":"The University of Cumbria",
+    "Output type code":"Q",
+    "Output type":"Digital or visual media",
+    "Number of outputs":1
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":32,
+    "Unit of Assessment":"Art and Design: History, Practice and Theory",
+    "Institution":"The University of Huddersfield",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":22
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":32,
+    "Unit of Assessment":"Art and Design: History, Practice and Theory",
+    "Institution":"The University of Leeds",
+    "Output type code":"M",
+    "Output type":"Exhibition",
+    "Number of outputs":1
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":32,
+    "Unit of Assessment":"Art and Design: History, Practice and Theory",
+    "Institution":"The University of Westminster",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":18
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":32,
+    "Unit of Assessment":"Art and Design: History, Practice and Theory",
+    "Institution":"University for the Creative Arts",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":24
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":32,
+    "Unit of Assessment":"Art and Design: History, Practice and Theory",
+    "Institution":"University of Central Lancashire",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":5
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":32,
+    "Unit of Assessment":"Art and Design: History, Practice and Theory",
+    "Institution":"University of Chester",
+    "Output type code":"L",
+    "Output type":"Artefact",
+    "Number of outputs":1
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":32,
+    "Unit of Assessment":"Art and Design: History, Practice and Theory",
+    "Institution":"University of Chester",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":4
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":32,
+    "Unit of Assessment":"Art and Design: History, Practice and Theory",
+    "Institution":"University of Derby",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":23
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":32,
+    "Unit of Assessment":"Art and Design: History, Practice and Theory",
+    "Institution":"University of Greenwich",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":15
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":32,
+    "Unit of Assessment":"Art and Design: History, Practice and Theory",
+    "Institution":"University of Portsmouth",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":14
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":32,
+    "Unit of Assessment":"Art and Design: History, Practice and Theory",
+    "Institution":"University of Southampton",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":2
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":33,
+    "Unit of Assessment":"Music, Drama, Dance, Performing Arts, Film and Screen Studies",
+    "Institution":"Bath Spa University",
+    "Output type code":"J",
+    "Output type":"Composition",
+    "Number of outputs":17
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":33,
+    "Unit of Assessment":"Music, Drama, Dance, Performing Arts, Film and Screen Studies",
+    "Institution":"Bath Spa University",
+    "Output type code":"Q",
+    "Output type":"Digital or visual media",
+    "Number of outputs":2
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":33,
+    "Unit of Assessment":"Music, Drama, Dance, Performing Arts, Film and Screen Studies",
+    "Institution":"Bath Spa University",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":5
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":33,
+    "Unit of Assessment":"Music, Drama, Dance, Performing Arts, Film and Screen Studies",
+    "Institution":"Bath Spa University",
+    "Output type code":"I",
+    "Output type":"Performance",
+    "Number of outputs":6
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":33,
+    "Unit of Assessment":"Music, Drama, Dance, Performing Arts, Film and Screen Studies",
+    "Institution":"Bath Spa University",
+    "Output type code":"H",
+    "Output type":"Website content",
+    "Number of outputs":2
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":33,
+    "Unit of Assessment":"Music, Drama, Dance, Performing Arts, Film and Screen Studies",
+    "Institution":"City, University of London",
+    "Output type code":"J",
+    "Output type":"Composition",
+    "Number of outputs":4
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":33,
+    "Unit of Assessment":"Music, Drama, Dance, Performing Arts, Film and Screen Studies",
+    "Institution":"City, University of London",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":1
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":33,
+    "Unit of Assessment":"Music, Drama, Dance, Performing Arts, Film and Screen Studies",
+    "Institution":"City, University of London",
+    "Output type code":"I",
+    "Output type":"Performance",
+    "Number of outputs":2
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":33,
+    "Unit of Assessment":"Music, Drama, Dance, Performing Arts, Film and Screen Studies",
+    "Institution":"De Montfort University",
+    "Output type code":"J",
+    "Output type":"Composition",
+    "Number of outputs":1
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":33,
+    "Unit of Assessment":"Music, Drama, Dance, Performing Arts, Film and Screen Studies",
+    "Institution":"De Montfort University",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":6
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":33,
+    "Unit of Assessment":"Music, Drama, Dance, Performing Arts, Film and Screen Studies",
+    "Institution":"Edinburgh Napier University",
+    "Output type code":"J",
+    "Output type":"Composition",
+    "Number of outputs":6
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":33,
+    "Unit of Assessment":"Music, Drama, Dance, Performing Arts, Film and Screen Studies",
+    "Institution":"Edinburgh Napier University",
+    "Output type code":"I",
+    "Output type":"Performance",
+    "Number of outputs":1
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":33,
+    "Unit of Assessment":"Music, Drama, Dance, Performing Arts, Film and Screen Studies",
+    "Institution":"Guildhall School of Music & Drama",
+    "Output type code":"J",
+    "Output type":"Composition",
+    "Number of outputs":13
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":33,
+    "Unit of Assessment":"Music, Drama, Dance, Performing Arts, Film and Screen Studies",
+    "Institution":"Guildhall School of Music & Drama",
+    "Output type code":"M",
+    "Output type":"Exhibition",
+    "Number of outputs":1
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":33,
+    "Unit of Assessment":"Music, Drama, Dance, Performing Arts, Film and Screen Studies",
+    "Institution":"Guildhall School of Music & Drama",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":1
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":33,
+    "Unit of Assessment":"Music, Drama, Dance, Performing Arts, Film and Screen Studies",
+    "Institution":"Guildhall School of Music & Drama",
+    "Output type code":"I",
+    "Output type":"Performance",
+    "Number of outputs":5
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":33,
+    "Unit of Assessment":"Music, Drama, Dance, Performing Arts, Film and Screen Studies",
+    "Institution":"Leeds Beckett University",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":3
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":33,
+    "Unit of Assessment":"Music, Drama, Dance, Performing Arts, Film and Screen Studies",
+    "Institution":"Queen's University of Belfast",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":9
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":33,
+    "Unit of Assessment":"Music, Drama, Dance, Performing Arts, Film and Screen Studies",
+    "Institution":"The University of Huddersfield",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":31
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":33,
+    "Unit of Assessment":"Music, Drama, Dance, Performing Arts, Film and Screen Studies",
+    "Institution":"The University of West London",
+    "Output type code":"J",
+    "Output type":"Composition",
+    "Number of outputs":1
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":33,
+    "Unit of Assessment":"Music, Drama, Dance, Performing Arts, Film and Screen Studies",
+    "Institution":"The University of West London",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":1
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":33,
+    "Unit of Assessment":"Music, Drama, Dance, Performing Arts, Film and Screen Studies",
+    "Institution":"University of Cambridge",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":1
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":33,
+    "Unit of Assessment":"Music, Drama, Dance, Performing Arts, Film and Screen Studies",
+    "Institution":"University of Glasgow",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":1
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":33,
+    "Unit of Assessment":"Music, Drama, Dance, Performing Arts, Film and Screen Studies",
+    "Institution":"University of Portsmouth",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":3
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":33,
+    "Unit of Assessment":"Music, Drama, Dance, Performing Arts, Film and Screen Studies",
+    "Institution":"University of South Wales \/ Prifysgol De Cymru",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":2
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":33,
+    "Unit of Assessment":"Music, Drama, Dance, Performing Arts, Film and Screen Studies",
+    "Institution":"University of Southampton",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":1
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":33,
+    "Unit of Assessment":"Music, Drama, Dance, Performing Arts, Film and Screen Studies",
+    "Institution":"University of Winchester",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":8
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":34,
+    "Unit of Assessment":"Communication, Cultural and Media Studies, Library and Information Management",
+    "Institution":"Bath Spa University",
+    "Output type code":"Q",
+    "Output type":"Digital or visual media",
+    "Number of outputs":8
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":34,
+    "Unit of Assessment":"Communication, Cultural and Media Studies, Library and Information Management",
+    "Institution":"Bath Spa University",
+    "Output type code":"M",
+    "Output type":"Exhibition",
+    "Number of outputs":1
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":34,
+    "Unit of Assessment":"Communication, Cultural and Media Studies, Library and Information Management",
+    "Institution":"Bath Spa University",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":2
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":34,
+    "Unit of Assessment":"Communication, Cultural and Media Studies, Library and Information Management",
+    "Institution":"Bournemouth University",
+    "Output type code":"Q",
+    "Output type":"Digital or visual media",
+    "Number of outputs":5
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":34,
+    "Unit of Assessment":"Communication, Cultural and Media Studies, Library and Information Management",
+    "Institution":"Bournemouth University",
+    "Output type code":"M",
+    "Output type":"Exhibition",
+    "Number of outputs":1
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":34,
+    "Unit of Assessment":"Communication, Cultural and Media Studies, Library and Information Management",
+    "Institution":"Queen Margaret University, Edinburgh",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":1
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":34,
+    "Unit of Assessment":"Communication, Cultural and Media Studies, Library and Information Management",
+    "Institution":"Staffordshire University",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":5
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":34,
+    "Unit of Assessment":"Communication, Cultural and Media Studies, Library and Information Management",
+    "Institution":"The University of West London",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":1
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":34,
+    "Unit of Assessment":"Communication, Cultural and Media Studies, Library and Information Management",
+    "Institution":"University of Glasgow",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":5
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":34,
+    "Unit of Assessment":"Communication, Cultural and Media Studies, Library and Information Management",
+    "Institution":"University of Gloucestershire",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":1
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":34,
+    "Unit of Assessment":"Communication, Cultural and Media Studies, Library and Information Management",
+    "Institution":"University of Winchester",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":1
+  },
+  {
+    "Main Panel":"D",
+    "UoA number":34,
+    "Unit of Assessment":"Communication, Cultural and Media Studies, Library and Information Management",
+    "Institution":"University of the West of England, Bristol",
+    "Output type code":"T",
+    "Output type":"Other",
+    "Number of outputs":1
+  }
+]

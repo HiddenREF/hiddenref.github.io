@@ -3,12 +3,23 @@
 This analysis explores portfolio-style research outputs submitted to
 REF2021.
 
-The analysis identified **504 outputs** across **36 institutions**,
-**8 Units of Assessment**, and **9 output types**.
+{% include "../includes/portfolio-statistics.md" %}
 
 [View the analysis code](https://github.com/HiddenREF/Portfolios){ .md-button }
 
 ---
+
+## Overview
+
+The distribution of identified portfolio outputs varies considerably
+across output types.
+
+<iframe
+  class="interactive-chart"
+  src="../../interactive/portfolio-output-types-chart.html"
+  title="Portfolio outputs by output type"
+  loading="lazy">
+</iframe>
 
 ## Explore the results
 

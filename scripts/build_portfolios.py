@@ -3,6 +3,7 @@ from urllib.request import urlretrieve
 
 import pandas as pd
 from itables import to_html_datatable
+import plotly.express as px
 
 
 # ---------------------------------------------------------
@@ -198,6 +199,32 @@ display_names = {
 
 records = df.rename(columns=display_names)
 
+# ---------------------------------------------------------
+# Dataset for the interactive explorer
+# ---------------------------------------------------------
+
+explorer_data = records[
+    [
+        "Main Panel",
+        "UoA number",
+        "Unit of Assessment",
+        "Institution",
+        "Output type code",
+        "Output type",
+        "Number of outputs",
+    ]
+].copy()
+
+explorer_data.to_json(
+    DOWNLOAD_DIR / "portfolio-explorer.json",
+    orient="records",
+    indent=2,
+)
+
+print(
+    "Created: "
+    "docs/downloads/portfolio-explorer.json"
+)
 
 # ---------------------------------------------------------
 # Build summary tables
@@ -261,6 +288,71 @@ by_main_panel = (
 
 
 # ---------------------------------------------------------
+# Interactive output-type chart
+# ---------------------------------------------------------
+
+chart_data = (
+    records.groupby(
+        "Output type",
+        as_index=False,
+        observed=True,
+    )["Number of outputs"]
+    .sum()
+    .sort_values(
+        "Number of outputs",
+        ascending=True,
+    )
+)
+
+
+fig = px.bar(
+    chart_data,
+    x="Number of outputs",
+    y="Output type",
+    orientation="h",
+    title="Portfolio outputs by output type",
+    labels={
+        "Number of outputs": "Number of outputs",
+        "Output type": "",
+    },
+)
+
+
+fig.update_traces(
+    marker_color="#f2622b",
+    hovertemplate=(
+        "<b>%{y}</b><br>"
+        "Outputs: %{x:,}"
+        "<extra></extra>"
+    ),
+)
+
+
+fig.update_layout(
+    template="plotly_white",
+    title_x=0,
+    margin=dict(
+        l=20,
+        r=20,
+        t=60,
+        b=40,
+    ),
+)
+
+
+fig.write_html(
+    INTERACTIVE_DIR / "portfolio-output-types-chart.html",
+    include_plotlyjs="cdn",
+    full_html=True,
+)
+
+print(
+    "Created: "
+    "docs/interactive/portfolio-output-types-chart.html"
+)
+
+
+# ---------------------------------------------------------
 # Create explanatory statistics
 # ---------------------------------------------------------
 
@@ -277,6 +369,52 @@ print("\nPortfolio statistics")
 for name, value in statistics.items():
     print(f"{name}: {value:,}")
 
+# ---------------------------------------------------------
+# Generate headline statistics for the website
+# ---------------------------------------------------------
+
+INCLUDES_DIR = PROJECT_ROOT / "docs" / "includes"
+INCLUDES_DIR.mkdir(parents=True, exist_ok=True)
+
+statistics_markdown = f"""
+<div class="stat-grid">
+
+<div class="stat-card">
+<strong>{statistics["outputs"]:,}</strong>
+<span>identified outputs</span>
+</div>
+
+<div class="stat-card">
+<strong>{statistics["institutions"]:,}</strong>
+<span>institutions</span>
+</div>
+
+<div class="stat-card">
+<strong>{statistics["uoas"]:,}</strong>
+<span>Units of Assessment</span>
+</div>
+
+<div class="stat-card">
+<strong>{statistics["output_types"]:,}</strong>
+<span>output types</span>
+</div>
+
+</div>
+"""
+
+statistics_file = (
+    INCLUDES_DIR / "portfolio-statistics.md"
+)
+
+statistics_file.write_text(
+    statistics_markdown.strip(),
+    encoding="utf-8",
+)
+
+print(
+    "Created: "
+    "docs/includes/portfolio-statistics.md"
+)
 
 # ---------------------------------------------------------
 # Generate a complete HTML document around an ITables table
