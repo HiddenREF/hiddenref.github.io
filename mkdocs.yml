@@ -1,0 +1,12 @@
+site_name: The Hidden REF
+site_description: Interactive results and analysis from The Hidden REF
+
+theme:
+  name: material
+
+nav:
+  - Home: index.md
+
+markdown_extensions:
+  - tables
+  - attr_list

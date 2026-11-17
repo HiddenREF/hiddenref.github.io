@@ -1,0 +1,14 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# MkDocs
+site/
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
