@@ -4,8 +4,21 @@ site_description: Interactive results and analysis from The Hidden REF
 theme:
   name: material
 
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+
 nav:
   - Home: index.md
+
+  - Results:
+      - Overview: results/index.md
+      - NTO vs TO relative scoring: results/nto-vs-to.md
+      - REF2021 Portfolios: results/portfolios.md
+
+  - About: about/index.md
 
 markdown_extensions:
   - tables
