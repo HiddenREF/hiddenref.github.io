@@ -12,3 +12,6 @@ site/
 # OS
 .DS_Store
 Thumbs.db
+
+# Temporary data downloaded when building the website
+data/portfolio_source.html

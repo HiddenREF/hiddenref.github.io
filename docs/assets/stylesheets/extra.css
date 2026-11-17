@@ -6,16 +6,16 @@
 /* ---------- Brand colours ---------- */
 
 :root {
-    --hiddenref-dark: #222222;
+    --hiddenref-dark: #021422;
     --hiddenref-light: #ffffff;
 
     /*
        Replace these with exact Hidden REF brand values
        once confirmed from the official assets.
     */
-    --hiddenref-primary: #5b2c83;
-    --hiddenref-secondary: #00a6a6;
-    --hiddenref-accent: #e83e8c;
+    --hiddenref-primary: #021422;
+    --hiddenref-secondary: #f2622b;
+    --hiddenref-accent: #ffffff;
 }
 
 
@@ -34,6 +34,7 @@
 
 .md-header {
     background-color: var(--hiddenref-primary);
+    height: 2.2rem;
 }
 
 
@@ -86,4 +87,43 @@
 
 .md-grid {
     max-width: 1400px;
+}
+
+/* =========================================================
+   Interactive result tables
+   ========================================================= */
+
+.interactive-table {
+    display: block;
+    width: 100%;
+    height: 650px;
+    border: 1px solid #dddddd;
+    border-radius: 4px;
+    background: #ffffff;
+}
+
+.interactive-table--small {
+    height: 400px;
+}
+
+.interactive-table--large {
+    height: 800px;
+}
+
+
+/* Responsive tables */
+
+@media screen and (max-width: 700px) {
+
+    .interactive-table {
+        height: 750px;
+    }
+
+    .interactive-table--small {
+        height: 500px;
+    }
+
+    .interactive-table--large {
+        height: 900px;
+    }
 }
