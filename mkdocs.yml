@@ -4,6 +4,9 @@ site_description: Interactive results and analysis from The Hidden REF
 theme:
   name: material
 
+  logo: assets/images/HiidenREF_logo_text.png
+  favicon: assets/images/HiddenREF_logo.png
+
   features:
     - navigation.tabs
     - navigation.sections
@@ -23,3 +26,6 @@ nav:
 markdown_extensions:
   - tables
   - attr_list
+
+extra_css:
+  - assets/stylesheets/extra.css

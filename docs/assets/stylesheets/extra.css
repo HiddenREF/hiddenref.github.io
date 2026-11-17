@@ -1,0 +1,89 @@
+/* =========================================================
+   The Hidden REF analysis website
+   ========================================================= */
+
+
+/* ---------- Brand colours ---------- */
+
+:root {
+    --hiddenref-dark: #222222;
+    --hiddenref-light: #ffffff;
+
+    /*
+       Replace these with exact Hidden REF brand values
+       once confirmed from the official assets.
+    */
+    --hiddenref-primary: #5b2c83;
+    --hiddenref-secondary: #00a6a6;
+    --hiddenref-accent: #e83e8c;
+}
+
+
+/* ---------- MkDocs Material theme ---------- */
+
+[data-md-color-scheme="default"] {
+    --md-primary-fg-color: var(--hiddenref-primary);
+    --md-primary-fg-color--light: var(--hiddenref-secondary);
+    --md-primary-fg-color--dark: var(--hiddenref-dark);
+
+    --md-accent-fg-color: var(--hiddenref-accent);
+}
+
+
+/* ---------- Header ---------- */
+
+.md-header {
+    background-color: var(--hiddenref-primary);
+}
+
+
+/* ---------- Navigation tabs ---------- */
+
+.md-tabs {
+    background-color: var(--hiddenref-primary);
+}
+
+
+/* ---------- Links ---------- */
+
+.md-typeset a {
+    color: var(--hiddenref-primary);
+}
+
+
+/* ---------- Primary buttons ---------- */
+
+.md-typeset .md-button--primary {
+    background-color: var(--hiddenref-primary);
+    border-color: var(--hiddenref-primary);
+    color: white;
+}
+
+.md-typeset .md-button--primary:hover {
+    background-color: var(--hiddenref-accent);
+    border-color: var(--hiddenref-accent);
+}
+
+
+/* ---------- Page headings ---------- */
+
+.md-typeset h1 {
+    color: var(--hiddenref-primary);
+    font-weight: 700;
+}
+
+.md-typeset h2 {
+    font-weight: 600;
+}
+
+
+/* ---------- Content width ---------- */
+
+/*
+   Give visualisations and interactive tables more room than
+   the normal documentation-style MkDocs layout.
+*/
+
+.md-grid {
+    max-width: 1400px;
+}
