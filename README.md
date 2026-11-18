@@ -26,39 +26,46 @@ Clone the repository:
 ```bash
 git clone https://github.com/HiddenREF/hiddenref.github.io.git
 cd hiddenref.github.io
+```
 
-#Crate Python virtual environment
+## Crate Python virtual environment and run the code
 
-## On macOS:
+### On macOS:
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
+```
 
-Install Python dependencies:
+## Install Python dependencies:
 
 ```bash
 python -m pip install --upgrade pip
 pip install -r requirements.txt
+```
 
-Run the build:
+Run the build (if scripts changed):
 
 ```bash
 python scripts/build_all.py
+```
 
-# Run the website locally:
+## Run the website locally:
 ```bash
 mkdocs serve
+```
 
 Then open your browser with the address:
 
 ```bash
 http://127.0.0.1:8000/
+```
 
 When Markdown or .css files are changed, you can see the changes automatically. To stop the server running, press ```Ctrl+C```
 
-## Repository structure:
+### Repository structure:
 
+```
 docs/
     assets/          Website images and CSS
     downloads/       Generated downloadable datasets
@@ -73,11 +80,14 @@ scripts/
 
 mkdocs.yml           MkDocs site configuration
 requirements.txt     Python environment
+```
 
 DO NOT manually edit files in 
 
+```
 docs/includes/
 docs/interactive/
 docs/downloads/
+```
 
 These are automatically generated. To change them, you need to edit one of the files in scripts/.
