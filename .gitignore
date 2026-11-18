@@ -15,3 +15,7 @@ Thumbs.db
 
 # Temporary data downloaded when building the website
 data/portfolio_source.html
+
+# Temporary analysis inputs
+data/GPA_difference_scores.csv
+data/plot_beeswarm.py

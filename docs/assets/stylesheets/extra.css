@@ -142,6 +142,18 @@
     background: #ffffff;
 }
 
+/* Taller layout for the NTO beeswarm */
+
+.interactive-chart--beeswarm {
+    height: 700px;
+}
+
+@media screen and (max-width: 700px) {
+    .interactive-chart--beeswarm {
+        height: 750px;
+    }
+}
+
 /* =========================================================
    Headline statistics
    ========================================================= */
