@@ -19,3 +19,5 @@ data/portfolio_source.html
 # Temporary analysis inputs
 data/GPA_difference_scores.csv
 data/plot_beeswarm.py
+
+deployment/
