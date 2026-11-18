@@ -133,7 +133,7 @@ for name, value in statistics.items():
 def beeswarm_positions(
     values,
     centre,
-    point_spacing=0.055,
+    point_spacing=0.02,
     vertical_bin=0.025,):
     """
     Calculate deterministic horizontal offsets for observations
