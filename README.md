@@ -37,6 +37,20 @@ python3 -m venv .venv
 source .venv/bin/activate
 ```
 
+### On Windows:
+```bash
+.venv\Scripts\Activate.ps1
+```
+If you get an error about the Execution Policy, change it by typing:
+
+```bash
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope Process
+```
+and again run the activation command:
+```bash
+.venv\Scripts\Activate.ps1
+```
+
 ## Install Python dependencies:
 
 ```bash
