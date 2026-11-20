@@ -9,13 +9,10 @@
     --hiddenref-dark: #021422;
     --hiddenref-light: #ffffff;
 
-    /*
-       Replace these with exact Hidden REF brand values
-       once confirmed from the official assets.
-    */
+    
     --hiddenref-primary: #021422;
-    --hiddenref-secondary: #f2622b;
-    --hiddenref-accent: #ffffff;
+    --hiddenref-secondary: #ffffff;
+    --hiddenref-accent: #f2622b;
 }
 
 
@@ -48,7 +45,7 @@
 /* ---------- Links ---------- */
 
 .md-typeset a {
-    color: var(--hiddenref-primary);
+    color: var(--hiddenref-accent);
 }
 
 

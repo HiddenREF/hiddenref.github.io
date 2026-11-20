@@ -59,3 +59,7 @@ causality or identify an optimal percentage of NTO submissions.
 The analysis code, methodology and original static visualisation are
 available in the
 [HiddenREF NTO vs TO relative scoring repository](https://github.com/HiddenREF/NTO-vs-TO-relative-scoring).
+
+## Suggested reference:
+
+- Wioleta Kijewska, James Baker, Simon Hettrick, Lyndsey Ballantyne, Michael Donnay, Gemma Derrick, Ben Thomas, and Ola Thomson, *Evidence on the relative performance of Not-Traditionally Submitted Outputs (NTOs) vs Traditional Outputs (TOs) in REF2021* (The Hidden REF, 2026) [https://github.com/HiddenREF/NTO-vs-TO-relative-scoring](https://github.com/HiddenREF/NTO-vs-TO-relative-scoring)

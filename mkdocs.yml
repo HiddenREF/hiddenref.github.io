@@ -12,6 +12,36 @@ theme:
     - navigation.sections
     - navigation.top
     - content.code.copy
+    - navigation.footer
+
+copyright: >
+  Unless otherwise stated, all data, code, interactives, and documentation 
+  are produced by The Hidden REF and made available under a 
+  <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  target="_blank" rel="noopener noreferrer">
+  CC0 1.0 Universal public domain dedication
+  </a>.
+
+
+extra:
+  generator: false
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/HiddenREF
+      name: Hidden REF on GitHub
+
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/company/hidden-ref
+      name: Hidden REF on LinkedIn
+
+    - icon: fontawesome/brands/bluesky
+      link: https://bsky.app/profile/hiddenref.bsky.social
+      name: Hidden REF on BlueSky
+
+    - icon: fontawesome/brands/youtube
+      link: https://www.youtube.com/@hiddenrefcampaign
+      name: Hidden REF on YouTube
+
 
 nav:
   - Home: index.md
