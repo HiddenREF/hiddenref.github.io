@@ -28,6 +28,8 @@ Hover over a point to see the institution and its submission data.
 
 ## What does GPA difference mean?
 
+All institutional Grade Point Averages (GPA) are calculated based on their REF2021 results whithin each Unit of Assessment. 
+
 The measure used in this analysis is:
 
 **GPA difference = Outputs GPA − Overall GPA**
@@ -41,8 +43,10 @@ Overall GPA.
 
 ## Interpretation
 
-The results do not demonstrate that submitting more NTOs causes
-improved REF performance.
+The results do not demonstrate that submitting more NTOs causes a
+worsened REF performance. The 5% threshold is explained in the [Hidden REF's 5% Manifesto](https://hidden-ref.org/5-manifesto/).
+
+The distributions of both groups are almost identical, carrying the same average values and with a minimal difference in medians, though not statistically significant.
 
 The comparison shows whether higher NTO representation was associated
 with a relative disadvantage in Outputs GPA; it does not establish

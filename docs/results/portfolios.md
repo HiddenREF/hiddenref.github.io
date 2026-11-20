@@ -1,7 +1,7 @@
 # Portfolios in REF2021
 
 This analysis explores portfolio-style research outputs submitted to
-REF2021.
+REF2021. 
 
 {% include "../includes/portfolio-statistics.md" %}
 
@@ -73,16 +73,6 @@ within each table and select a column heading to change the sorting.
 
 ---
 
-## Download the data
-
-[Download all portfolio records](../downloads/portfolio-records.csv){ .md-button .md-button--primary }
-
-[By institution](../downloads/portfolios-by-institution.csv) ·
-[By Unit of Assessment](../downloads/portfolios-by-uoa.csv) ·
-[By output type](../downloads/portfolios-by-output-type.csv)
-
----
-
 ## Method
 
 The underlying analysis, identification method and source code are
@@ -91,6 +81,18 @@ available in the
 
 The tables presented here are generated from the published analysis
 results.
+
+---
+
+## Download the data
+
+[Download all portfolio records](../downloads/portfolio-records.csv){ .md-button .md-button--primary }
+
+[By institution](../downloads/portfolios-by-institution.csv) ·
+[By Unit of Assessment](../downloads/portfolios-by-uoa.csv) ·
+[By output type](../downloads/portfolios-by-output-type.csv)
+
+
 
 ## Suggested reference:
 
