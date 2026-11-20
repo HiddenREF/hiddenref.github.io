@@ -239,8 +239,8 @@ by_institution = (
     .sum()
     .sort_values(
         ["Number of outputs", "Institution"],
-        ascending=[False, True],
-    )
+        ascending=[False, True],)
+    .reset_index(drop=True)
 )
 
 by_uoa = (
@@ -256,8 +256,8 @@ by_uoa = (
     .sum()
     .sort_values(
         ["Number of outputs", "UoA number"],
-        ascending=[False, True],
-    )
+        ascending=[False, True],)
+    .reset_index(drop=True)
 )
 
 by_output_type = (
@@ -272,8 +272,8 @@ by_output_type = (
     .sum()
     .sort_values(
         ["Number of outputs", "Output type"],
-        ascending=[False, True],
-    )
+        ascending=[False, True],)
+    .reset_index(drop=True)
 )
 
 by_main_panel = (
@@ -284,6 +284,7 @@ by_main_panel = (
     )["Number of outputs"]
     .sum()
     .sort_values("Main Panel")
+    .reset_index(drop=True)
 )
 
 
