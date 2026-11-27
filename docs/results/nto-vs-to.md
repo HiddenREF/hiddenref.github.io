@@ -53,7 +53,7 @@ with a relative disadvantage in Outputs GPA; it does not establish
 causality or identify an optimal percentage of NTO submissions.
 
 
-## Data
+## Data download
 
 [GPA difference scores](../downloads/GPA_difference_scores.csv){ .md-button }
 

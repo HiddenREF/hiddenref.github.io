@@ -50,6 +50,7 @@ nav:
       - Overview: results/index.md
       - NTO vs TO relative scoring: results/nto-vs-to.md
       - REF2021 Portfolios: results/portfolios.md
+  - Data: data_tab/index.md
 
   - About: about/index.md
 
